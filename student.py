@@ -1,5 +1,3 @@
-thisdic= {
-    "name": "krishna",
-    "age": 20,
-}
-print(thisdic)
+print("harikuttan shonna")
+print("vaza")
+print("katt_kozi_harikuttan")
